@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SM Invitational 2023 - Disease Detectives B</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; padding: 20px; max-width: 900px; margin: auto; }
+        h1, h2, h3 { color: #2C3E50; }
+        .question { margin-bottom: 25px; padding: 15px; border: 1px solid #EAECEE; border-radius: 5px; }
+        .answer-key { font-weight: bold; color: #C0392B; }
+        .select-all label { display: block; margin-bottom: 5px; }
+        .sub-section { margin-top: 30px; border-top: 2px solid #BDC3C7; padding-top: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        table, th, td { border: 1px solid #ddd; }
+        th, td { padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        .fill-in input[type="text"] { width: 90%; padding: 5px; }
+        .math-calculation { font-style: italic; }
+        .instructions { background-color: #fcf8e3; border: 1px solid #fbeed5; padding: 10px; border-radius: 4px; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SM INVITATIONAL 2023 - Disease Detectives B</h1>
+        <p>Date: 2/11/23 | Total Points: 116pt</p>
+        <p>Name(s): _________________________ | School: _________________________ | Team Number: _________________________</p>
+    </header>
+
+    <hr>
+
+    <section id="multiple-choice" class="sub-section">
+        <h2>Multiple Choice</h2>
+        <p class="instructions">Choose the best option (2pt each) or Select All That Apply (3pt each). The correct answers are marked as the key for reference.</p>
+
+        <div class="question">
+            <p><strong>1.</strong> Which of the following is NOT a vector?</p>
+            <label><input type="radio" name="q1" value="a"> a. A mosquito</label><br>
+            <label><input type="radio" name="q1" value="b"><span class="answer-key"> b. An E. coli bacterium</span></label><br>
+            <label><input type="radio" name="q1" value="c"> c. A rabid dog</label><br>
+            <label><input type="radio" name="q1" value="d"> d. A tick</label>
+        </div>
+
+        <div class="question">
+            <p><strong>2.</strong> A chronic disease is one that</p>
+            <label><input type="radio" name="q2" value="a"><span class="answer-key"> a. lasts at least a year</span></label><br>
+            <label><input type="radio" name="q2" value="b"> b. often results in death</label><br>
+            <label><input type="radio" name="q2" value="c"> c. cannot be treated</label><br>
+            <label><input type="radio" name="q2" value="d"> d. is inherited genetically</label>
+        </div>
+
+        <div class="question">
+            <p><strong>3.</strong> Which word would best describe the disease malaria in a region with consistently high rates of malaria infection?</p>
+            <label><input type="radio" name="q3" value="a"> a. Epidemic</label><br>
+            <label><input type="radio" name="q3" value="b"> b. Pandemic</label><br>
+            <label><input type="radio" name="q3" value="c"><span class="answer-key"> c. Endemic</span></label><br>
+            <label><input type="radio" name="q3" value="d"> d. Hyperemic</label>
+        </div>
+
+        <div class="question">
+            <p><strong>4.</strong> The agent of a disease could be all of the following except</p>
+            <label><input type="radio" name="q4" value="a"> a. a bacterium</label><br>
+            <label><input type="radio" name="q4" value="b"> b. a virus</label><br>
+            <label><input type="radio" name="q4" value="c"> c. a toxic chemical</label><br>
+            <label><input type="radio" name="q4" value="d"><span class="answer-key"> d. a genetic predisposition</span></label>
+        </div>
+
+        <div class="question">
+            <p><strong>5.</strong> In the natural history of a disease, the stage of clinical disease is when</p>
+            <label><input type="radio" name="q5" value="a"> a. the host is first infected by the disease</label><br>
+            <label><input type="radio" name="q5" value="b"><span class="answer-key"> b. the diagnosis of the disease usually occurs</span></label><br>
+            <label><input type="radio" name="q5" value="c"> c. the host has not yet become contagious</label><br>
+            <label><input type="radio" name="q5" value="d"> d. the host has begun receiving treatment for the disease</label>
+        </div>
+        
+        <div class="question">
+            <p><strong>6.</strong> Lycanthropy is a chronic disease caused by a human-transmissible virus. It is only spread during the full moon, when the infected transform to resemble wolves and try to bite others, transmitting the disease. In the epidemiological triad, the full moon would fall under:</p>
+            <label><input type="radio" name="q6" value="a"> a. Agent</label><br>
+            <label><input type="radio" name="q6" value="b"> b. Host</label><br>
+            <label><input type="radio" name="q6" value="c"><span class="answer-key"> c. Environment</span></label><br>
+            <label><input type="radio" name="q6" value="d"> d. None of the above</label>
+        </div>
+
+        <div class="question">
+            <p><strong>7.</strong> The 5-Step Process for Surveillance includes which of the following: (SELECT ALL THAT APPLY)</p>
+            <div class="select-all">
+                <label><input type="checkbox" name="q7" value="a"><span class="answer-key"> a. linking to action</span></label>
+                <label><input type="checkbox" name="q7" value="b"> b. performing medical checkups</label>
+                <label><input type="checkbox" name="q7" value="c"><span class="answer-key"> c. collecting data</span></label>
+                <label><input type="checkbox" name="q7" value="d"> d. quarantining the infected</label>
+                <label><input type="checkbox" name="q7" value="e"><span class="answer-key"> e. sharing data</span></label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>8.</strong> A cluster of cases is a group of cases that are close together in ________ and ________.</p>
+            <label><input type="radio" name="q8" value="a"> a. duration; severity</label><br>
+            <label><input type="radio" name="q8" value="b"> b. age; weight</label><br>
+            <label><input type="radio" name="q8" value="c"><span class="answer-key"> c. time; place</span></label><br>
+            <label><input type="radio" name="q8" value="d"> d. cause; effect</label>
+        </div>
+
+        <div class="question">
+            <p><strong>9.</strong> Important factors to consider in prioritizing health problems for surveillance include: (SELECT ALL THAT APPLY)</p>
+            <div class="select-all">
+                <label><input type="checkbox" name="q9" value="a"><span class="answer-key"> a. Ability to treat or prevent the problem</span></label>
+                <label><input type="checkbox" name="q9" value="b"><span class="answer-key"> b. Resources required for effective surveillance</span></label>
+                <label><input type="checkbox" name="q9" value="c"><span class="answer-key"> c. Communicability of the health problem</span></label>
+                <label><input type="checkbox" name="q9" value="d"><span class="answer-key"> d. Socioeconomic impact of the problem</span></label>
+                <label><input type="checkbox" name="q9" value="e"><span class="answer-key"> e. Severity and/or mortality rate of the problem</span></label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>10.</strong> Which form of surveillance is designed to quickly identify an outbreak of a disease, particularly if the process of diagnosing the disease is time consuming or unreliable?</p>
+            <label><input type="radio" name="q10" value="a"> a. passive surveillance</label><br>
+            <label><input type="radio" name="q10" value="b"> b. active surveillance</label><br>
+            <label><input type="radio" name="q10" value="c"><span class="answer-key"> c. syndromic surveillance</span></label><br>
+            <label><input type="radio" name="q10" value="d"> d. sentinel surveillance</label>
+        </div>
+
+        <div class="question">
+            <p><strong>11.</strong> Benefits of this form of surveillance include the ability to obtain more detailed case information than may be feasible on a larger scale:</p>
+            <label><input type="radio" name="q11" value="a"> a. passive surveillance</label><br>
+            <label><input type="radio" name="q11" value="b"> b. active surveillance</label><br>
+            <label><input type="radio" name="q11" value="c"> c. syndromic surveillance</label><br>
+            <label><input type="radio" name="q11" value="d"><span class="answer-key"> d. sentinel surveillance</span></label>
+        </div>
+
+        <div class="question">
+            <p><strong>12.</strong> If a doctor diagnoses a patient with whooping cough and decides to file a report with the local health department, this is definitely an example of (SELECT ALL THAT APPLY)</p>
+            <div class="select-all">
+                <label><input type="checkbox" name="q12" value="a"><span class="answer-key"> a. passive surveillance</span></label>
+                <label><input type="checkbox" name="q12" value="b"> b. active surveillance</label>
+                <label><input type="checkbox" name="q12" value="c"> c. syndromic surveillance</label>
+                <label><input type="checkbox" name="q12" value="d"> d. sentinel surveillance</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>13.</strong> During the Covid-19 pandemic, many crowdsourced apps were created for people to self-report any symptoms they had that were consistent with the case definition of Covid-19. This data was then shared with health organizations and epidemiologists. This is an example of (SELECT ALL THAT APPLY)</p>
+            <div class="select-all">
+                <label><input type="checkbox" name="q13" value="a"><span class="answer-key"> a. passive surveillance</span></label>
+                <label><input type="checkbox" name="q13" value="b"> b. active surveillance</label>
+                <label><input type="checkbox" name="q13" value="c"><span class="answer-key"> c. syndromic surveillance</span></label>
+                <label><input type="checkbox" name="q13" value="d"> d. sentinel surveillance</label>
+            </div>
+        </div>
+
+        <div class="question">
+            <p><strong>14.</strong> Bill falls ill and is sent to the hospital. He is treated with a plasma transfusion, and he receives the antibodies of a donor who recovered from the same illness Bill now has. However, a few days later while still in recovery at the hospital, Bill is infected by a new disease from an orangutan that broke into the hospital. During his time at the hospital, Bill has received or experienced which of the following? (SELECT ALL THAT APPLY)</p>
+            <div class="select-all">
+                <label><input type="checkbox" name="q14" value="a"><span class="answer-key"> a. A nosocomial infection</span></label>
+                <label><input type="checkbox" name="q14" value="b"> b. Prophylaxis</label>
+                <label><input type="checkbox" name="q14" value="c"> c. Primary prevention</label>
+                <label><input type="checkbox" name="q14" value="d"><span class="answer-key"> d. A zoonotic infection</span></label>
+                <label><input type="checkbox" name="q14" value="e"><span class="answer-key"> e. Passive immunity</span></label>
+            </div>
+        </div>
+    </section>
+
+    <section id="disease-agents" class="sub-section">
+        <h2>Disease Agents (1pt each)</h2>
+        <p>Classify the following diseases according to the type of agent that causes them. Write the corresponding letter in the blank.</p>
+        
+        <table style="width: 40%; float: left; margin-right: 20px;">
+            <thead>
+                <tr><th>Agent Type</th><th>Letter</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Virus</td><td>A</td></tr>
+                <tr><td>Bacteria</td><td>B</td></tr>
+                <tr><td>Fungus</td><td>C</td></tr>
+                <tr><td>Macroparasite</td><td>D</td></tr>
+                <tr><td>Prion</td><td>E</td></tr>
+                <tr><td>Protozoa</td><td>F</td></tr>
+            </tbody>
+        </table>
+        
+        <table style="width: 55%; float: left;">
+            <thead>
+                <tr><th>#</th><th>Disease</th><th>Agent (Letter)</th></tr>
+            </thead>
+            <tbody>
+                <tr class="fill-in"><td>1.</td><td>Malaria</td><td><input type="text" style="width: 50px;"> <span class="answer-key">(F)</span></td></tr>
+                <tr class="fill-in"><td>2.</td><td>The common cold</td><td><input type="text" style="width: 50px;"> <span class="answer-key">(A)</span></td></tr>
+                <tr class="fill-in"><td>3.</td><td>Mad Cow Disease</td><td><input type="text" style="width: 50px;"> <span class="answer-key">(E)</span></td></tr>
+                <tr class="fill-in"><td>4.</td><td>Ringworm</td><td><input type="text" style="width: 50px;"> <span class="answer-key">(C)</span></td></tr>
+                <tr class="fill-in"><td>5.</td><td>Mange</td><td><input type="text" style="width: 50px;"> <span class="answer-key">(D)</span></td></tr>
+                <tr class="fill-in"><td>6.</td><td>Whooping cough</td><td><input type="text" style="width: 50px;"> <span class="answer-key">(B)</span></td></tr>
+                <tr class="fill-in"><td>7.</td><td>Rabies</td><td><input type="text" style="width: 50px;"> <span class="answer-key">(A)</span></td></tr>
+                <tr class="fill-in"><td>8.</td><td>Scabies</td><td><input type="text" style="width: 50px;"> <span class="answer-key">(D)</span></td></tr>
+                <tr class="fill-in"><td>9.</td><td>Measles</td><td><input type="text" style="width: 50px;"> <span class="answer-key">(A)</span></td></tr>
+            </tbody>
+        </table>
+        <div style="clear: both;"></div>
+    </section>
+
+    <section id="terminology" class="sub-section">
+        <h2>Disease Control Terminology (1pt per connection)</h2>
+        <p>Using clearly drawn, straight lines (or matching letters/numbers in an online format), connect the following terms to their definitions. Then, connect each definition to the appropriate example.</p>
+        <p class="instructions">Note: For an online test, students would typically match Term to Definition to Example. The lines below represent the correct connections.</p>
+        
+        <table style="width: 100%;">
+            <thead>
+                <tr><th>Term</th><th>Definition (Matching Letter)</th><th>Example (Matching Number)</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>**Control**</td><td>A. The reduction of disease incidence, prevalence, morbidity or mortality in a local area to an acceptable level as a result of deliberate efforts; continued intervention measures are required to maintain the reduction.</td><td>1. Smallpox</td></tr>
+                <tr><td>**Elimination**</td><td>B. The complete stop of transmission of a disease in a specific geographic area or country, but not worldwide. Continued intervention measures are required to maintain this status.</td><td>2. Rabies</td></tr>
+                <tr><td>**Eradication**</td><td>C. Permanent reduction to zero of the worldwide incidence of infection caused by a specific agent as a result of deliberate efforts; intervention measures are no longer needed.</td><td>3. None</td></tr>
+                <tr><td>**Extinction**</td><td>D. The specific infectious agent no longer exists in nature or in the laboratory.</td><td>4. Poliomyelitis</td></tr>
+                <tr><td colspan="3"><span class="answer-key">KEY: Control (A) &rarr; Poliomyelitis (4); Elimination (B) &rarr; Rabies (2); Eradication (C) &rarr; Smallpox (1); Extinction (D) &rarr; None (3)</span></td></tr>
+            </tbody>
+        </table>
+    </section>
+    
+    <section id="true-false" class="sub-section">
+        <h2>True or False (1pt each)</h2>
+        <table style="width: 100%;">
+            <thead>
+                <tr><th>#</th><th>Statement</th><th>T/F</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>1.</td><td>Vaccines result in active immunity.</td><td><span class="answer-key">T</span></td></tr>
+                <tr><td>2.</td><td>Fluoridated water is an example of chemoprophylaxis.</td><td><span class="answer-key">T</span></td></tr>
+                <tr><td>3.</td><td>A flea is a possible example of a fomite.</td><td><span class="answer-key">F</span></td></tr>
+                <tr><td>4.</td><td>An index case is a hypothetical "average" case which perfectly matches the case definition.</td><td><span class="answer-key">F</span></td></tr>
+                <tr><td>5.</td><td>The clinical approach to epidemiology focuses primarily on the health of communities and populations.</td><td><span class="answer-key">F</span></td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="outbreak-analysis" class="sub-section">
+        <h2>Outbreak Analysis, Investigation and Control</h2>
+        <p class="instructions">Read the scenario carefully to answer the following questions.</p>
+        <blockquote style="background-color: #ecf0f1; padding: 10px;">
+            <p>There has been an outbreak of the recently discovered bacteria *Bacillus zombii*. The disease caused by the bacteria results in symptoms after an average latent period of 2 days. The symptoms of this disease include a severe rash, headache, trouble sleeping, slight muscular atrophy resulting in a limp, and, in some cases, increased levels of aggression combined with delusions and a desire to consume nervous tissue. The combination of the last three more severe symptoms is commonly referred to as "zombie syndrome," and not all infections will advance to this stage. In 100% of cases that do develop zombie syndrome, the disease ultimately results in death. The bacteria is transmitted through bodily fluids, often via the saliva of individuals with zombie syndrome, however, the bacteria can also be spread by individuals who have only lesser symptoms or who are entirely asymptomatic despite testing positive for the bacteria. In addition to the bodily fluids of living hosts, the bacteria can survive and spread in human cadavers as well as in the soil. The majority of cases appear to occur in elderly or immunocompromised people, with no cases having been observed in anyone under the age of 20.</p>
+        </blockquote>
+
+        <div class="question">
+            <p><strong>1.</strong> List the 6 parts of the chain of infection in order (it doesn't matter which you start with). (4pt)</p>
+            <ol>
+                <li class="answer-key">Agent</li>
+                <li class="answer-key">Reservoir</li>
+                <li class="answer-key">Portal of exit</li>
+                <li class="answer-key">Mode of transmission</li>
+                <li class="answer-key">Portal of entry</li>
+                <li class="answer-key">Susceptible host</li>
+            </ol>
+        </div>
+
+        <div class="question">
+            <p><strong>2.</strong> For each part of the chain of infection, name the thing that fulfills that role for this specific disease. (6pt, tie breaker)</p>
+            <ul>
+                <li>Agent: <span class="answer-key">*Bacillus zombii* bacteria</span></li>
+                <li>Reservoir: <span class="answer-key">infected humans/corpses/soil (only need one)</span></li>
+                <li>Portal of exit: <span class="answer-key">saliva (or spread of bodily fluids)</span></li>
+                <li>Mode of transmission: <span class="answer-key">direct contact</span></li>
+                <li>Portal of entry: <span class="answer-key">bites/open wounds</span></li>
+                <li>Susceptible host: <span class="answer-key">people 20 and up, elderly, immunocompromised</span></li>
+            </ul>
+        </div>
+
+        <div class="question">
+            <p><strong>3.</strong> Name a potential **primary prevention** strategy that could be taken to address this disease. (2.5pt)</p>
+            <textarea rows="3" cols="80"></textarea> <span class="answer-key">(EX: Cremating infected corpses, limiting contact with the dead of infected, quarantine, etc.)</span>
+        </div>
+        
+        <div class="question">
+            <p><strong>4.</strong> Name a potential **secondary prevention** strategy that could be taken to address this disease. (2.5pt)</p>
+            <textarea rows="3" cols="80"></textarea> <span class="answer-key">(EX: testing for disease, administering antibiotics.)</span>
+        </div>
+
+        <div class="question">
+            <p><strong>5.</strong> Name a potential **tertiary prevention** strategy that could be taken to address this disease. (2.5pt)</p>
+            <textarea rows="3" cols="80"></textarea> <span class="answer-key">(EX: physical therapy for limp/crutches/etc, sedatives/sleeping pills, rash meds, etc.)</span>
+        </div>
+
+        <div class="question">
+            <p><strong>6.</strong> Name a potential **quaternary prevention** strategy that could be taken to address this disease. (2.5pt)</p>
+            <textarea rows="3" cols="80"></textarea> <span class="answer-key">(EX: avoid excessive medicalization for those with lesser or no symptoms, avoid overly invasive testing or treatments.)</span>
+        </div>
+
+        <div class="question">
+            <p>The outbreak initially occurred in a government facility in southern Nevada, with the earliest cases consisting of several government employees who called in sick on January 4th. However, on January 9th, several new clinical cases were reported, consisting of people who had been in nearby Las Vegas, but had not been to the government facility.</p>
+            <p><strong>7.</strong> Using all of the information available to you, construct a detailed **case definition** for a suspected case of this disease, including elements of time, person, and place. (8pts, tie breaker)</p>
+            <textarea rows="5" cols="80"></textarea> <span class="answer-key">(EX: Person over 20; Symptoms: severe rash, headache, trouble sleeping, and/or limp, aggression; Time: Symptoms began about 2 days after contact with gov facility (Jan 2 or after) or Jan 7 for Vegas.)</span>
+        </div>
+
+        <div class="question">
+            <p><strong>8.</strong> Explain what could be changed about this case definition to make it a definition for a **confirmed case**. (2pt)</p>
+            <textarea rows="3" cols="80"></textarea> <span class="answer-key">(EX: lab test confirmation, starting to eat nervous tissue/brains.)</span>
+        </div>
+    </section>
+
+    <section id="statistics" class="sub-section">
+        <h2>Statistical Calculations (1.5pt each)</h2>
+        <p>For 20 days after the outbreak started, the government facility of 2000 people has been locked down, with nobody being allowed to leave. In total, 700 people have been infected at the facility, and there is now an average of 50 new cases per day. 300 people have died of the disease, so far.</p>
+        <p>Calculate the following statistics. Include units when appropriate, and circle your answer (for paper tests).</p>
+        
+        <div class="question fill-in">
+            <p><strong>9. a. Current attack rate</strong></p>
+            <p class="math-calculation">Attack Rate = No. of new cases of disease during time interval / Population at risk at start of time interval</p>
+            <p>Calculation: <input type="text" style="width: 250px;"></p>
+            <p class="answer-key">Answer: 50 / (2000 - 300) = 0.0294 (per day)</p>
+        </div>
+        
+        <div class="question fill-in">
+            <p><strong>9. b. Total incidence rate</strong></p>
+            <p class="math-calculation">Incidence = (New Cases) / (Population x Timeframe)</p>
+            <p>Calculation: <input type="text" style="width: 250px;"></p>
+            <p class="answer-key">Answer: 700 / (20 * 2000) = 0.0175 (per day)</p>
+        </div>
+        
+        <div class="question fill-in">
+            <p><strong>9. c. Current prevalence</strong></p>
+            <p>Calculation: <input type="text" style="width: 250px;"></p>
+            <p class="answer-key">Answer: (700 - 300) / (2000 - 300) = 0.2353</p>
+        </div>
+        
+        <div class="question fill-in">
+            <p><strong>9. d. Mortality rate</strong></p>
+            <p>Calculation: <input type="text" style="width: 250px;"></p>
+            <p class="answer-key">Answer: 300 / 2000 = 0.15</p>
+        </div>
+        
+        <div class="question fill-in">
+            <p><strong>9. e. Case-fatality rate</strong></p>
+            <p>Calculation: <input type="text" style="width: 250px;"></p>
+            <p class="answer-key">Answer: 300 / 700 ≈ 0.4286</p>
+        </div>
+    </section>
+
+    <section id="red-meat-study" class="sub-section">
+        <h2>Red Meat Study</h2>
+        <p>A study was done to discover why some people infected with the *zombii* bacteria developed zombie syndrome while others did not. The hypothesis was that people who had eaten red meat during the latent period were more likely to develop zombie syndrome. 100 people who did not develop syndrome (controls) and 100 people who did (cases) were questioned about red meat consumption during the two days before symptoms began. Results are below.</p>
+
+        <table style="width: 50%;">
+            <thead>
+                <tr><th></th><th>Zombie Syndrome (Cases)</th><th>No Zombie Syndrome (Controls)</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>**Red Meat**</td><td>72</td><td>68</td></tr>
+                <tr><td>**No Red Meat**</td><td>28</td><td>32</td></tr>
+            </tbody>
+        </table>
+
+        <div class="question fill-in">
+            <p><strong>10.</strong> What type of study was this? (3pt)</p>
+            <input type="text"> <span class="answer-key">(Case-control)</span>
+        </div>
+        
+        <div class="question fill-in">
+            <p><strong>11.</strong> Calculate relative risk. (1.5pt)</p>
+            <input type="text"> <span class="answer-key">(72/(72+68) / 28/(28+32) ≈ 1.102)</span>
+        </div>
+
+        <div class="question">
+            <p><strong>12.</strong> List the Bradford Hill Criteria for Causality. (4.5pt)</p>
+            <p class="answer-key">Strength of association, consistency, specificity, temporality, biological gradient, (biological) plausibility, coherence, experiment, analogy</p>
+        </div>
+        
+        <div class="question">
+            <p><strong>13.</strong> Choose three of the criteria, and explain for each one how the available evidence meets or does not meet the criterion to show that eating red meat during the latent period of the disease causes zombie syndrome. Make sure to clearly indicate which criteria you are addressing. (2pt each, tie breaker)</p>
+            <ol>
+                <li>Criterion: <input type="text" style="width: 150px;"> Explanation: <textarea rows="3" cols="60"></textarea></li>
+                <li>Criterion: <input type="text" style="width: 150px;"> Explanation: <textarea rows="3" cols="60"></textarea></li>
+                <li>Criterion: <input type="text" style="width: 150px;"> Explanation: <textarea rows="3" cols="60"></textarea></li>
+            </ol>
+            <p class="answer-key">*(See document for key examples, e.g., Strength of association: Not met because RR of 1.102 is a weak association)*</p>
+        </div>
+    </section>
+
+    <section id="anthrax-study" class="sub-section">
+        <h2>Anthrax Exposure Study</h2>
+        <p>A second study was conducted to determine if previous exposure to *Bacillus anthracis* affected the likelihood of people infected with *Bacillus zombii* developing zombie syndrome. 200 people were selected who had been infected with the *zombii* bacteria: 100 had been previously infected with *B. anthracis*, while the other 100 had never been exposed. Results are below.</p>
+
+        <table style="width: 50%;">
+            <thead>
+                <tr><th></th><th>Zombie Syndrome</th><th>No Zombie Syndrome</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>**Anthrax**</td><td>3</td><td>97</td></tr>
+                <tr><td>**No Anthrax**</td><td>8</td><td>92</td></tr>
+            </tbody>
+        </table>
+
+        <div class="question fill-in">
+            <p><strong>14.</strong> What type of study is this? (3pt)</p>
+            <input type="text"> <span class="answer-key">(Cohort)</span>
+        </div>
+        
+        <div class="question fill-in">
+            <p><strong>15.</strong> Calculate the odds ratio. (1.5pt)</p>
+            <input type="text"> <span class="answer-key">(3*92 / 8*97 ≈ 0.3557)</span>
+        </div>
+    </section>
+
+    <section id="rothmans-pies" class="sub-section">
+        <h2>Rothman's Causal Pies</h2>
+        <p>The Rothman's causal pies below were eventually developed to explain the causes of zombie syndrome.</p>
+        
+        <div style="text-align: center; margin: 20px 0;">
+             <img src="https://i.imgur.com/example_image_rothmans_pies.png" alt="Figure 1.17 Rothman's Causal Pies" style="max-width: 300px;">
+             
+        </div>
+
+        <div class="question fill-in">
+            <p><strong>16.</strong> What type of cause is represented by the letter A? (2pt)</p>
+            <input type="text"> <span class="answer-key">(necessary cause)</span>
+        </div>
+        
+        <div class="question fill-in">
+            <p><strong>17.</strong> What specific thing is this cause most likely to be? (2pt)</p>
+            <input type="text"> <span class="answer-key">(Exposure to the bacteria)</span>
+        </div>
+    </section>
+
+</body>
+</html>
